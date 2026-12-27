@@ -7,6 +7,7 @@ I write Verilog modules and test them in the Digital simulator — connecting Ve
 ## Structure
 
 Each folder is a separate topic/module with Verilog files.
+The catalog Base contains a database with entries corresponding to the Verilog language.
 
 ## Goals
 
