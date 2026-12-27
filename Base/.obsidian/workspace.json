@@ -10,6 +10,7 @@
           {
             "id": "c4a70e1f9c167dd3",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -20,12 +21,13 @@
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "Verilog"
             }
           },
           {
-            "id": "626e5d509981aa96",
+            "id": "d745cc006b26f6e7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -40,9 +42,43 @@
               "icon": "lucide-file",
               "title": "Модуль"
             }
+          },
+          {
+            "id": "d3d5fee0a8a19184",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Параметр модуля.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Параметр модуля"
+            }
+          },
+          {
+            "id": "aba71d624f32e4ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Порт модуля.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Порт модуля"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -209,10 +245,13 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "626e5d509981aa96",
+  "active": "d3d5fee0a8a19184",
   "lastOpenFiles": [
-    "Verilog.md",
+    "Порт модуля.md",
+    "Параметр модуля.md",
     "Модуль.md",
+    "Verilog.md",
+    "Модуль.txt",
     "ver1/Отображение (операция).md",
     "ver1/Натуральные числа.md",
     "ver1/Математика.md"
