@@ -1,0 +1,6 @@
+
+```verilog
+always @(*) begin
+
+end
+```
