@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Процедурный блок always.md",
+                "file": "Порт модуля.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Процедурный блок always"
+              "title": "Порт модуля"
+            }
+          },
+          {
+            "id": "d7b27ff7c831673d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Параметр модуля.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Параметр модуля"
             }
           },
           {
@@ -66,7 +83,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Внутренний провод.md",
+                "file": "VERILOG_PLAN.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -74,11 +91,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Внутренний провод"
+              "title": "VERILOG_PLAN"
+            }
+          },
+          {
+            "id": "52c65d9cba8f806f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Конкатенация.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Конкатенация"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -246,16 +280,17 @@
       "random-note:Открыть случайную заметку": false
     }
   },
-  "active": "da9f2b24550ee98e",
+  "active": "52c65d9cba8f806f",
   "lastOpenFiles": [
-    "VERILOG_PLAN.md",
-    "Процедурный блок always.md",
-    "Модуль.md",
-    "Внутренний провод.md",
-    "Verilog.md",
-    "Оператор выбора case.md",
     "Порт модуля.md",
     "Параметр модуля.md",
+    "Процедурный блок always.md",
+    "Конкатенация.md",
+    "VERILOG_PLAN.md",
+    "Внутренний провод.md",
+    "Модуль.md",
+    "Verilog.md",
+    "Оператор выбора case.md",
     "Условный оператор if-else.md",
     "Блок операторов begin end.md",
     "Модуль.txt",
