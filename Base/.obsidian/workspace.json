@@ -44,40 +44,6 @@
             }
           },
           {
-            "id": "d3d5fee0a8a19184",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Порт модуля.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Порт модуля"
-            }
-          },
-          {
-            "id": "d7b27ff7c831673d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Параметр модуля.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Параметр модуля"
-            }
-          },
-          {
             "id": "da9f2b24550ee98e",
             "type": "leaf",
             "state": {
@@ -93,26 +59,9 @@
               "icon": "lucide-file",
               "title": "VERILOG_PLAN"
             }
-          },
-          {
-            "id": "52c65d9cba8f806f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Конкатенация.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Конкатенация"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -280,12 +229,12 @@
       "random-note:Открыть случайную заметку": false
     }
   },
-  "active": "52c65d9cba8f806f",
+  "active": "da9f2b24550ee98e",
   "lastOpenFiles": [
+    "Конкатенация.md",
     "Порт модуля.md",
     "Параметр модуля.md",
     "Процедурный блок always.md",
-    "Конкатенация.md",
     "VERILOG_PLAN.md",
     "Внутренний провод.md",
     "Модуль.md",
